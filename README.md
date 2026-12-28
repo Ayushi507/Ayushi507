@@ -144,11 +144,11 @@
 <div align="center">
 
 <a href="https://github.com/Ayushi507">
-  <img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ayushi507&show_icons=true&hide_border=true&bg_color=0f0a1a&title_color=fb7185&text_color=f3efff&icon_color=34d399&ring_color=a78bfa" alt="Ayushi507 GitHub statistics" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=Ayushi507&show_icons=true&hide_border=true&bg_color=0f0a1a&title_color=fb7185&text_color=f3efff&icon_color=34d399&ring_color=a78bfa" alt="Ayushi507 GitHub statistics" />
 </a>
 &nbsp;
 <a href="https://github.com/Ayushi507">
-  <img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ayushi507&layout=compact&hide_border=true&bg_color=0f0a1a&title_color=fb7185&text_color=f3efff&langs_count=6" alt="Ayushi507 top programming languages" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Ayushi507&layout=compact&hide_border=true&bg_color=0f0a1a&title_color=fb7185&text_color=f3efff&langs_count=6" alt="Ayushi507 top programming languages" />
 </a>
 
 <br/><br/>
@@ -196,7 +196,7 @@
     <img src="https://img.shields.io/badge/Email-ayushi29507%40gmail.com-a78bfa?style=for-the-badge&logo=gmail&logoColor=white&labelColor=19122b" alt="Email Ayushi Raj" />
   </a>
   &nbsp;
-  <a href="https://ayushiraj.me">
+  <a href="https://www.ayushiraj.me">
     <img src="https://img.shields.io/badge/Portfolio-ayushiraj.me-34d399?style=for-the-badge&logo=vercel&logoColor=white&labelColor=19122b" alt="Visit Ayushi Raj portfolio" />
   </a>
 </p>
