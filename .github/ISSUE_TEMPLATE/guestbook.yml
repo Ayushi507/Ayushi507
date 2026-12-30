@@ -1,0 +1,17 @@
+name: Sign Studio Guestbook
+description: Leave a friendly note on Ayushi's Studio GitHub profile postcard!
+title: "[Note] "
+labels: ["guestbook"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Welcome to **Ayushi's Studio**! Keep your message short (it appears on the profile postcard footer on the next refresh).
+  - type: input
+    id: note
+    attributes:
+      label: Short note (1 line)
+      description: Displayed publicly on Ayushi507's GitHub profile.
+      placeholder: Love the studio aesthetic — keep building!
+    validations:
+      required: true

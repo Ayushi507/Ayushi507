@@ -1,0 +1,63 @@
+name: Refresh Ayushi's Studio
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/**"
+      - "profile-3d-contrib/**"
+      - "README.md"
+
+permissions:
+  contents: write
+  issues: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build dual-theme studio SVGs & README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STUDIO_LAT: ${{ secrets.STUDIO_LAT }}
+          STUDIO_LON: ${{ secrets.STUDIO_LON }}
+        run: python scripts/build_studio.py
+
+      - name: Generate 3D Contribution Skyline
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Rebuild README to link 3D Skyline
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STUDIO_LAT: ${{ secrets.STUDIO_LAT }}
+          STUDIO_LON: ${{ secrets.STUDIO_LON }}
+        run: python scripts/build_studio.py
+
+      - name: Commit & push refreshed visuals
+        run: |
+          git config --local user.name "Ayushi507"
+          git config --local user.email "ayushi29507@gmail.com"
+          git add assets/v2 profile-3d-contrib README.md
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(studio): refresh live SVGs & 3D skyline [skip ci]"
+          git pull --rebase origin main
+          git push origin main

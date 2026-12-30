@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 417 195" width="417" height="195" role="img" aria-label="Ayushi507 live GitHub studio metrics">
+  <defs>
+    <clipPath id="scClip"><rect x="0" y="0" width="417" height="195" rx="14"/></clipPath>
+    <linearGradient id="goldSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F3B562" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F3B562" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F3B562" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+    .sheen { animation: sh 6s ease-in-out infinite; }
+    @keyframes sh { 0%, 100% { transform: translateX(-180px); opacity: 0.08; } 50% { transform: translateX(360px); opacity: 0.22; } }
+    
+</style>
+  <g clip-path="url(#scClip)">
+    <rect x="0" y="0" width="417" height="195" fill="#251C2F"/>
+    <rect x="0" y="-20" width="130" height="240" transform="rotate(18 65 97)" fill="url(#goldSheen)" class="sheen"/>
+    <!-- Header -->
+    <text x="20" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#F3B562">01 &#183; STUDIO TELEMETRY</text>
+    <text x="397" y="25" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#B9AEC9">@AYUSHI507</text>
+    <line x1="20" y1="36" x2="397" y2="36" stroke="#3B2E4A" stroke-width="1"/>
+    <!-- Hero Streak Tile -->
+    <rect x="20" y="48" width="154" height="128" rx="12" fill="#1F1728" stroke="#F3B562" stroke-width="1.3"/>
+    <text x="97" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="1.4" fill="#F3B562">LONGEST STREAK</text>
+    <text x="97" y="120" text-anchor="middle" font-family="'PlayfairEmbed', Georgia, 'Times New Roman', serif" font-weight="600" font-size="42" fill="#F5EDE0">214<tspan font-size="18" fill="#F3B562">d</tspan></text>
+    <text x="97" y="148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#B9AEC9">Current: 0d</text>
+    <rect x="67" y="159" width="60" height="3" rx="1.5" fill="#F3B562" opacity="0.82"/>
+    <!-- 2x2 Secondary KPI Tiles -->
+    <rect x="186" y="48" width="100" height="59" rx="10" fill="#1F1728" stroke="#30243D" stroke-width="1"/>
+    <text x="200" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1" fill="#B9AEC9">YEARLY</text>
+    <text x="200" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5EDE0">362</text>
+
+    <rect x="297" y="48" width="100" height="59" rx="10" fill="#1F1728" stroke="#30243D" stroke-width="1"/>
+    <text x="311" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1" fill="#B9AEC9">COMMITS</text>
+    <text x="311" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5EDE0">200+</text>
+
+    <rect x="186" y="117" width="100" height="59" rx="10" fill="#1F1728" stroke="#30243D" stroke-width="1"/>
+    <text x="200" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1" fill="#B9AEC9">REPOS</text>
+    <text x="200" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5EDE0">12</text>
+
+    <rect x="297" y="117" width="100" height="59" rx="10" fill="#1F1728" stroke="#30243D" stroke-width="1"/>
+    <text x="311" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1" fill="#B9AEC9">FOLLOWERS</text>
+    <text x="311" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#6EE7B7">1</text>
+    <!-- Border -->
+    <rect x="0.75" y="0.75" width="415.5" height="193.5" rx="13.5" fill="none" stroke="#3B2E4A" stroke-width="1.2"/>
+  </g>
+</svg>

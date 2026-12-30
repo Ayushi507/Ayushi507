@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 417 220" width="417" height="220" role="img" aria-label="Stride — Remote Career OS &amp; ATS Resume Studio">
+  <defs><linearGradient id="bgrad_stride_dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F3B562"/><stop offset="55%" stop-color="#F3B562"/><stop offset="100%" stop-color="#C4B5FD"/></linearGradient></defs>
+  <style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+    .blink1 { animation: bl 2.6s ease-in-out infinite; }
+    .blink2 { animation: bl 2.6s ease-in-out 1.1s infinite; }
+    @keyframes bl { 0%, 100% { opacity: 0.92; } 50% { opacity: 0.3; } }
+    .scan { animation: sc 3.4s ease-in-out infinite; }
+    @keyframes sc { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(18px); } }
+    .bar0 { animation: eq 1.6s ease-in-out infinite; transform-origin: center; }
+    .bar1 { animation: eq 1.9s ease-in-out 0.3s infinite; transform-origin: center; }
+    .bar2 { animation: eq 2.2s ease-in-out 0.6s infinite; transform-origin: center; }
+    @keyframes eq { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.45; } }
+    
+</style>
+  <rect x="1" y="1" width="415" height="218" rx="15" fill="#251C2F" stroke="url(#bgrad_stride_dark)" stroke-width="2"/>
+  <!-- Top eyebrow tag -->
+  <rect x="20" y="18" width="96" height="21" rx="10.5" fill="#3A2C1D"/>
+  <text x="68" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" font-weight="700" letter-spacing="1.1" fill="#F3B562">&#9733; FLAGSHIP</text>
+  <text x="395" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#B9AEC9">pushed 2d ago</text>
+  <!-- Title & Subtitle -->
+  <text x="20" y="72" font-family="'PlayfairEmbed', Georgia, 'Times New Roman', serif" font-weight="600" font-size="25" fill="#F5EDE0">Stride</text>
+  <text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9AEC9">Remote Career OS &amp; ATS Resume Studio</text>
+  <!-- Live Visual Motif -->
+  <circle cx="332" cy="84" r="26" fill="none" stroke="#3B2E4A" stroke-width="5"/><circle cx="332" cy="84" r="26" fill="none" stroke="#F3B562" stroke-width="5" stroke-dasharray="132 164" transform="rotate(-90 332 84)"/><text x="332" y="88" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#F5EDE0">ATS</text><rect x="370" y="64" width="24" height="6" rx="3" fill="#C4B5FD" opacity="0.8"/><rect x="370" y="76" width="18" height="6" rx="3" fill="#F3B562" opacity="0.8"/><rect x="370" y="88" width="22" height="6" rx="3" fill="#6EE7B7" opacity="0.8"/><line x1="292" y1="62" x2="292" y2="106" stroke="#F3B562" stroke-width="1.5" opacity="0.55" class="scan"/>
+  <!-- Momentum Sparkline -->
+  <text x="22" y="131" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.2" fill="#9486A8">8W MOMENTUM</text>
+  <path d="M 22.0 178.0 L 50.3 178.0 L 78.6 142.5 L 106.9 140.0 L 135.1 140.0 L 163.4 175.5 L 191.7 175.5 L 220.0 173.1 L 220.0 180.0 L 22.0 180.0 Z" fill="#3A2C1D" opacity="0.22"/><path d="M 22.0 178.0 L 50.3 178.0 L 78.6 142.5 L 106.9 140.0 L 135.1 140.0 L 163.4 175.5 L 191.7 175.5 L 220.0 173.1" fill="none" stroke="#F3B562" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.0" cy="178.0" r="1.5" fill="#F3B562" opacity="0.72"/><circle cx="50.3" cy="178.0" r="1.5" fill="#F3B562" opacity="0.72"/><circle cx="78.6" cy="142.5" r="1.5" fill="#F3B562" opacity="0.72"/><circle cx="106.9" cy="140.0" r="1.5" fill="#F3B562" opacity="0.72"/><circle cx="135.1" cy="140.0" r="1.5" fill="#F3B562" opacity="0.72"/><circle cx="163.4" cy="175.5" r="1.5" fill="#F3B562" opacity="0.72"/><circle cx="191.7" cy="175.5" r="1.5" fill="#F3B562" opacity="0.72"/><circle cx="220.0" cy="173.1" r="2.4" fill="#F3B562" opacity="1.0"/>
+  <!-- Right stats readout -->
+  <text x="395" y="152" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F5EDE0">99 commits</text>
+  <text x="395" y="168" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#B9AEC9">&#9733; 0 &#183; 0 forks</text>
+  <!-- Stack Footer -->
+  <line x1="20" y1="186" x2="397" y2="186" stroke="#30243D" stroke-width="1"/>
+  <text x="20" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#B9AEC9">Next.js 16 · Prisma 7 · Turso · FastAPI</text>
+</svg>

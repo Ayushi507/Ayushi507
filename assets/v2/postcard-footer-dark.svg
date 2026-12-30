@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 96" width="846" height="96" role="img" aria-label="Postcard footer and latest guestbook note">
+  <rect x="0.75" y="0.75" width="844.5" height="94.5" rx="14" fill="#251C2F" stroke="#3B2E4A" stroke-width="1.2"/>
+  <rect x="12" y="12" width="822" height="72" rx="9" fill="none" stroke="#30243D" stroke-width="1" stroke-dasharray="5 5"/>
+  <!-- Air-mail stamp -->
+  <rect x="760" y="21" width="56" height="54" rx="4" fill="#1F1728" stroke="#FB7185" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <text x="788" y="45" text-anchor="middle" font-family="'PlayfairEmbed', Georgia, 'Times New Roman', serif" font-weight="600" font-size="14" fill="#FB7185">AR</text>
+  <text x="788" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" letter-spacing="1" fill="#B9AEC9">2026</text>
+  <!-- Postcard Message -->
+  <text x="34" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="1.6" fill="#FB7185">05 &#183; THE LETTERS</text>
+  <text x="34" y="57" font-family="'PlayfairEmbed', Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="17" fill="#F5EDE0">Quiet focus. Honest craft. Open to remote internships.</text>
+  <text x="34" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#B9AEC9">No guestbook notes yet — leave the very first note via GitHub Issues.</text>
+</svg>

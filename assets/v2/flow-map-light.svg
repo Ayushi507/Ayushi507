@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 252" width="846" height="252" role="img" aria-label="Architecture flow map connecting studio technologies to shipped projects">
+  <style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+    .flow { stroke-dasharray: 6 6; animation: fl 2.4s linear infinite; }
+    @keyframes fl { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+    
+</style>
+  <rect x="0.75" y="0.75" width="844.5" height="250.5" rx="16" fill="#EFE4D0" stroke="#D6C6AE" stroke-width="1.2"/>
+  <text x="24" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#C77B1B">03 &#183; STUDIO SYSTEM MAP</text>
+  <text x="822" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#6E625B">FOUNDATIONS &#8594; CORE &#8594; SHIPPED</text>
+  <line x1="24" y1="38" x2="822" y2="38" stroke="#D6C6AE" stroke-width="1"/>
+
+  <!-- Left -> Center Flowing Bezier Paths -->
+  <path d="M 212 78 C 280 78, 286 138, 344 138" fill="none" stroke="#6D4AC9" stroke-width="1.7" class="flow"/>
+  <path d="M 212 138 L 344 138" fill="none" stroke="#C77B1B" stroke-width="1.7" class="flow"/>
+  <path d="M 212 198 C 280 198, 286 138, 344 138" fill="none" stroke="#14825E" stroke-width="1.7" class="flow"/>
+
+  <!-- Center -> Right Flowing Bezier Paths -->
+  <path d="M 502 138 C 562 138, 566 68, 626 68" fill="none" stroke="#14825E" stroke-width="1.7" class="flow"/>
+  <path d="M 502 138 C 562 138, 566 115, 626 115" fill="none" stroke="#C77B1B" stroke-width="1.7" class="flow"/>
+  <path d="M 502 138 C 562 138, 566 162, 626 162" fill="none" stroke="#BE3455" stroke-width="1.7" class="flow"/>
+  <path d="M 502 138 C 562 138, 566 209, 626 209" fill="none" stroke="#B84C27" stroke-width="1.7" class="flow"/>
+
+  <!-- Left Nodes -->
+  <rect x="28" y="56" width="184" height="44" rx="10" fill="#FAF4EA" stroke="#6D4AC9" stroke-width="1.2"/>
+  <text x="44" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#231A24">Languages &amp; UI</text>
+  <text x="44" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6E625B">TS · JS · Python · Rust · Next</text>
+
+  <rect x="28" y="116" width="184" height="44" rx="10" fill="#FAF4EA" stroke="#C77B1B" stroke-width="1.2"/>
+  <text x="44" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#231A24">Security &amp; AI</text>
+  <text x="44" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6E625B">AES-GCM · Groq · Gemini · STT</text>
+
+  <rect x="28" y="176" width="184" height="44" rx="10" fill="#FAF4EA" stroke="#14825E" stroke-width="1.2"/>
+  <text x="44" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#231A24">Cloud &amp; Data</text>
+  <text x="44" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6E625B">Turso · MongoDB · Vercel · Render</text>
+
+  <!-- Center Crest -->
+  <rect x="344" y="102" width="158" height="72" rx="14" fill="#251C2F" stroke="#C77B1B" stroke-width="2"/>
+  <text x="423" y="132" text-anchor="middle" font-family="'PlayfairEmbed', Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="17" fill="#F5EDE0">Ayushi&#39;s Studio</text>
+  <text x="423" y="151" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1.4" fill="#C77B1B">CRAFT &amp; PRIVACY</text>
+
+  <!-- Right Nodes -->
+  <rect x="626" y="49" width="192" height="38" rx="9" fill="#FAF4EA" stroke="#14825E" stroke-width="1.2"/>
+  <circle cx="643" cy="68" r="4" fill="#14825E"/>
+  <text x="655" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#231A24">AlyraLock</text>
+  <text x="804" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#6E625B">ZK Vault</text>
+
+  <rect x="626" y="96" width="192" height="38" rx="9" fill="#FAF4EA" stroke="#C77B1B" stroke-width="1.2"/>
+  <circle cx="643" cy="115" r="4" fill="#C77B1B"/>
+  <text x="655" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#231A24">Stride</text>
+  <text x="804" y="119" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#6E625B">Career OS</text>
+
+  <rect x="626" y="143" width="192" height="38" rx="9" fill="#FAF4EA" stroke="#BE3455" stroke-width="1.2"/>
+  <circle cx="643" cy="162" r="4" fill="#BE3455"/>
+  <text x="655" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#231A24">Coco AI</text>
+  <text x="804" y="166" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#6E625B">Copilot</text>
+
+  <rect x="626" y="190" width="192" height="38" rx="9" fill="#FAF4EA" stroke="#B84C27" stroke-width="1.2"/>
+  <circle cx="643" cy="209" r="4" fill="#B84C27"/>
+  <text x="655" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#231A24">AXIOM</text>
+  <text x="804" y="213" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#6E625B">Rust Router</text>
+</svg>
