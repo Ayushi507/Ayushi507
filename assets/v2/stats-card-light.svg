@@ -25,16 +25,16 @@
     <rect x="20" y="48" width="154" height="128" rx="12" fill="#FAF4EA" stroke="#C77B1B" stroke-width="1.3"/>
     <text x="97" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="1.4" fill="#C77B1B">LONGEST STREAK</text>
     <text x="97" y="120" text-anchor="middle" font-family="'PlayfairEmbed', Georgia, 'Times New Roman', serif" font-weight="600" font-size="42" fill="#231A24">214<tspan font-size="18" fill="#C77B1B">d</tspan></text>
-    <text x="97" y="148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#6E625B">Current: 0d</text>
+    <text x="97" y="148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" fill="#6E625B">Current: 1d</text>
     <rect x="67" y="159" width="60" height="3" rx="1.5" fill="#C77B1B" opacity="0.82"/>
     <!-- 2x2 Secondary KPI Tiles -->
     <rect x="186" y="48" width="100" height="59" rx="10" fill="#FAF4EA" stroke="#E2D4BD" stroke-width="1"/>
     <text x="200" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1" fill="#6E625B">YEARLY</text>
-    <text x="200" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#231A24">362</text>
+    <text x="200" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#231A24">363</text>
 
     <rect x="297" y="48" width="100" height="59" rx="10" fill="#FAF4EA" stroke="#E2D4BD" stroke-width="1"/>
     <text x="311" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1" fill="#6E625B">COMMITS</text>
-    <text x="311" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#231A24">200+</text>
+    <text x="311" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#231A24">201+</text>
 
     <rect x="186" y="117" width="100" height="59" rx="10" fill="#FAF4EA" stroke="#E2D4BD" stroke-width="1"/>
     <text x="200" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1" fill="#6E625B">REPOS</text>

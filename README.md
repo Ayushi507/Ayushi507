@@ -82,13 +82,20 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayushi507/Ayushi507/output/github-contribution-grid-snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ayushi507/Ayushi507/output/github-contribution-grid-snake.svg" /><img alt="Contribution grid snake animation" src="https://raw.githubusercontent.com/Ayushi507/Ayushi507/output/github-contribution-grid-snake-dark.svg" width="846" /></picture>
 
+<details>
+<summary><b>&#9733; &nbsp;View 3D Contribution Skyline</b></summary>
+
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" /><source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season.svg" /><img alt="3D Contribution Skyline" src="./profile-3d-contrib/profile-night-view.svg" width="846" /></picture></div>
+
+</details>
+
 </div>
 
 **Recent Commits**
 
+- **`Ayushi507`** — [Launch Ayushi's Studio v2 self-hosted dual-theme profile](https://github.com/Ayushi507/Ayushi507/commit/7062423dac442c0e8d784a3ef946ba86e1d057c9) &nbsp;<sub>`1m ago`</sub>
 - **`Ayushi507`** — [Switch to live stats mirror and direct portfolio URL](https://github.com/Ayushi507/Ayushi507/commit/8a9264668e1c4b66eb77d94f3ad6d97ca088d4d7) &nbsp;<sub>`1d ago`</sub>
 - **`Ayushi507`** — [Redesign Ayushi507 profile with Nocturne Atelier monograph and output-b…](https://github.com/Ayushi507/Ayushi507/commit/c70f0c119667150423d49079b995630726c2576d) &nbsp;<sub>`1d ago`</sub>
-- **`Stride`** — [Remove duplicate NEXTAUTH_URL override in nextauth route](https://github.com/Ayushi507/Stride-Career-Engine/commit/868fe5d32810da8345a20c37344b447124a16eed) &nbsp;<sub>`2d ago`</sub>
 
 <br/>
 
