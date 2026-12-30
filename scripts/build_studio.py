@@ -27,8 +27,8 @@ PROFILE_REPO = f"{OWNER}/{OWNER}"
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 
 # Optional privacy-safe secrets (default to rounded regional coords if unset; city name is NEVER displayed!)
-STUDIO_LAT = float(os.environ.get("STUDIO_LAT", "24.89") or "24.89")
-STUDIO_LON = float(os.environ.get("STUDIO_LON", "85.54") or "85.54")
+STUDIO_LAT = float((os.environ.get("STUDIO_LAT") or "").strip() or "24.89")
+STUDIO_LON = float((os.environ.get("STUDIO_LON") or "").strip() or "85.54")
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS_DIR = ROOT / "assets" / "v2"
@@ -434,39 +434,45 @@ def fetch_weather() -> dict[str, Any]:
     now_ist = datetime.now(IST)
     hour = now_ist.hour
     default_sky = "night" if (hour >= 19 or hour < 5) else ("sunset" if (hour >= 17 or hour < 7) else "morning")
-    try:
-        url = (
-            f"https://api.open-meteo.com/v1/forecast?"
-            f"latitude={STUDIO_LAT}&longitude={STUDIO_LON}"
-            f"&current=temperature_2m,weather_code,is_day&timezone=Asia%2FKolkata"
-        )
-        data = http_get_json(url, timeout=10)
-        cur = data.get("current", {})
-        temp = round(float(cur.get("temperature_2m", 22)))
-        code = int(cur.get("weather_code", 0))
-        is_day = int(cur.get("is_day", 0))
-        if code in (0, 1):
-            label = "Clear"
-            kind = "clear"
-        elif code in (2, 3, 45, 48):
-            label = "Cloudy"
-            kind = "cloud"
-        elif code >= 51:
-            label = "Rain"
-            kind = "rain"
-        else:
-            label = "Clear"
-            kind = "clear"
-        if is_day == 0:
-            sky = "night"
-        elif hour >= 17 or hour < 7:
-            sky = "sunset"
-        else:
-            sky = "morning"
-        return {"temp": temp, "label": label, "kind": kind, "sky": sky, "time_ist": now_ist}
-    except Exception as exc:
-        print(f"[warn] Weather fallback: {exc}")
-        return {"temp": None, "label": "Clear", "kind": "clear", "sky": default_sky, "time_ist": now_ist}
+    url = (
+        f"https://api.open-meteo.com/v1/forecast?"
+        f"latitude={STUDIO_LAT}&longitude={STUDIO_LON}"
+        f"&current=temperature_2m,weather_code,is_day&timezone=Asia%2FKolkata"
+    )
+    last_exc: Exception | None = None
+    for attempt in range(2):
+        try:
+            data = http_get_json(url, timeout=15)
+            cur = data.get("current", {})
+            temp = round(float(cur.get("temperature_2m", 22)))
+            code = int(cur.get("weather_code", 0))
+            is_day = int(cur.get("is_day", 0))
+            if code in (0, 1):
+                label = "Clear"
+                kind = "clear"
+            elif code in (2, 3, 45, 48):
+                label = "Cloudy"
+                kind = "cloud"
+            elif code >= 51:
+                label = "Rain"
+                kind = "rain"
+            else:
+                label = "Clear"
+                kind = "clear"
+            if is_day == 0:
+                sky = "night"
+            elif hour >= 17 or hour < 7:
+                sky = "sunset"
+            else:
+                sky = "morning"
+            return {"temp": temp, "label": label, "kind": kind, "sky": sky, "time_ist": now_ist}
+        except Exception as exc:
+            last_exc = exc
+            if attempt == 0:
+                import time
+                time.sleep(1.5)
+    print(f"[warn] Weather fallback: {last_exc}")
+    return {"temp": None, "label": "Clear", "kind": "clear", "sky": default_sky, "time_ist": now_ist}
 
 
 def fetch_all_data() -> dict[str, Any]:
@@ -1565,11 +1571,13 @@ def build_readme(data: dict[str, Any]) -> str:
     )
 
     def skill_picture(alt: str, icons: str) -> str:
+        # Encode commas as %2C because HTML5/GitHub srcset treats raw commas as candidate separators!
+        enc_icons = icons.replace(",", "%2C")
         return (
             f'<picture>'
-            f'<source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i={icons}&theme=dark" />'
-            f'<source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i={icons}&theme=light" />'
-            f'<img alt="{esc(alt)}" src="https://skillicons.dev/icons?i={icons}&theme=dark" />'
+            f'<source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i={enc_icons}&theme=dark" />'
+            f'<source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i={enc_icons}&theme=light" />'
+            f'<img alt="{esc(alt)}" src="https://skillicons.dev/icons?i={enc_icons}&theme=dark" />'
             f'</picture>'
         )
 

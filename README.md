@@ -52,15 +52,15 @@
 
 ### 03 &middot; The Bookshelf &mdash; Stack &amp; Craft
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,rust,html,css&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,python,rust,html,css&theme=light" /><img alt="Languages" src="https://skillicons.dev/icons?i=ts,js,python,rust,html,css&theme=dark" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Crust%2Chtml%2Ccss&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Crust%2Chtml%2Ccss&theme=light" /><img alt="Languages" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Crust%2Chtml%2Ccss&theme=dark" /></picture>
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi,electron&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi,electron&theme=light" /><img alt="Frameworks and APIs" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi,electron&theme=dark" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Celectron&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Celectron&theme=light" /><img alt="Frameworks and APIs" src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cnodejs%2Cexpress%2Cfastapi%2Celectron&theme=dark" /></picture>
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,prisma,sqlite,docker,git,githubactions,vercel,figma,postman&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,prisma,sqlite,docker,git,githubactions,vercel,figma,postman&theme=light" /><img alt="Databases and cloud tools" src="https://skillicons.dev/icons?i=mongodb,prisma,sqlite,docker,git,githubactions,vercel,figma,postman&theme=dark" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb%2Cprisma%2Csqlite%2Cdocker%2Cgit%2Cgithubactions%2Cvercel%2Cfigma%2Cpostman&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb%2Cprisma%2Csqlite%2Cdocker%2Cgit%2Cgithubactions%2Cvercel%2Cfigma%2Cpostman&theme=light" /><img alt="Databases and cloud tools" src="https://skillicons.dev/icons?i=mongodb%2Cprisma%2Csqlite%2Cdocker%2Cgit%2Cgithubactions%2Cvercel%2Cfigma%2Cpostman&theme=dark" /></picture>
 
 <br/>
 
