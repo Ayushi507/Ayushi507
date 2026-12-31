@@ -30,7 +30,7 @@
     <!-- 2x2 Secondary KPI Tiles -->
     <rect x="186" y="48" width="100" height="59" rx="10" fill="#1F1728" stroke="#30243D" stroke-width="1"/>
     <text x="200" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1" fill="#B9AEC9">YEARLY</text>
-    <text x="200" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5EDE0">366</text>
+    <text x="200" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5EDE0">367</text>
 
     <rect x="297" y="48" width="100" height="59" rx="10" fill="#1F1728" stroke="#30243D" stroke-width="1"/>
     <text x="311" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1" fill="#B9AEC9">COMMITS</text>
