@@ -18,7 +18,7 @@
   <!-- Top eyebrow tag -->
   <rect x="20" y="18" width="96" height="21" rx="10.5" fill="#19352D"/>
   <text x="68" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" font-weight="700" letter-spacing="1.1" fill="#6EE7B7">&#9733; FLAGSHIP</text>
-  <text x="395" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#B9AEC9">pushed 3d ago</text>
+  <text x="395" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#B9AEC9">pushed 4d ago</text>
   <!-- Title & Subtitle -->
   <text x="20" y="72" font-family="'PlayfairEmbed', Georgia, 'Times New Roman', serif" font-weight="600" font-size="25" fill="#F5EDE0">AlyraLock</text>
   <text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#B9AEC9">Zero-Knowledge Password Vault</text>

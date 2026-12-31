@@ -18,7 +18,7 @@
   <!-- Top eyebrow tag -->
   <rect x="20" y="18" width="96" height="21" rx="10.5" fill="#FADCE3"/>
   <text x="68" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" font-weight="700" letter-spacing="1.1" fill="#BE3455">&#9679; DESKTOP</text>
-  <text x="395" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#6E625B">pushed 5mo ago</text>
+  <text x="395" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#6E625B">pushed 6mo ago</text>
   <!-- Title & Subtitle -->
   <text x="20" y="72" font-family="'PlayfairEmbed', Georgia, 'Times New Roman', serif" font-weight="600" font-size="25" fill="#231A24">Coco AI</text>
   <text x="20" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#6E625B">Stealth Desktop Study &amp; Interview Copilot</text>
