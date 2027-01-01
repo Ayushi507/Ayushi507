@@ -93,9 +93,9 @@
 
 **Recent Commits**
 
-- **`Ayushi507`** — [Encode skillicons srcset commas and retry weather fetch](https://github.com/Ayushi507/Ayushi507/commit/28e42ca36cadc92f9441cb1e8ae003e1feac2959) &nbsp;<sub>`1d ago`</sub>
-- **`Ayushi507`** — [Launch Ayushi's Studio v2 self-hosted dual-theme profile](https://github.com/Ayushi507/Ayushi507/commit/7062423dac442c0e8d784a3ef946ba86e1d057c9) &nbsp;<sub>`1d ago`</sub>
-- **`Ayushi507`** — [Switch to live stats mirror and direct portfolio URL](https://github.com/Ayushi507/Ayushi507/commit/8a9264668e1c4b66eb77d94f3ad6d97ca088d4d7) &nbsp;<sub>`3d ago`</sub>
+- **`Ayushi507`** — [Encode skillicons srcset commas and retry weather fetch](https://github.com/Ayushi507/Ayushi507/commit/28e42ca36cadc92f9441cb1e8ae003e1feac2959) &nbsp;<sub>`2d ago`</sub>
+- **`Ayushi507`** — [Launch Ayushi's Studio v2 self-hosted dual-theme profile](https://github.com/Ayushi507/Ayushi507/commit/7062423dac442c0e8d784a3ef946ba86e1d057c9) &nbsp;<sub>`2d ago`</sub>
+- **`Ayushi507`** — [Switch to live stats mirror and direct portfolio URL](https://github.com/Ayushi507/Ayushi507/commit/8a9264668e1c4b66eb77d94f3ad6d97ca088d4d7) &nbsp;<sub>`4d ago`</sub>
 
 <br/>
 
